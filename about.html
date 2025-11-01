@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title dir="rtl">منصة "أدويتي" – MyMeds</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#" class="logo">MyMeds</a>
+      
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="meds.html"> all meds- مستودع الادوية</a></li>
+          <li><a href="login.html">Singup</a></li>
+          <li><a href="about.html" class="active">Details</a></li>
+        </ul>
+        <div class="nav-icons">
+          <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </div>
+          <button class="theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="fas fa-sun"></i> <i class="fas fa-moon"></i>
+          </button>
+          <button class="menu-toggle" aria-label="Toggle Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header> 
+    <main>
+      
+          <section>
+            <header dir="rtl" class="major">
+              <h2>مهام منصتنا </h2>
+            </header>
+            <div  dir="rtl" class="features">
+              <article>
+               
+                <div class="content">
+                  <h3> متابعة الأدوية اليومية</h3>
+                  <p>
+                    نظام ذكي يذكّرك بمواعيد تناول أدويتك بدقّة، ويعرض الجرعات حسب حالتك الصحية لضمان انتظام العلاج.</p>
+              </article>
+              <article>
+            
+                <div class="content">
+                  <h3>تنبيهات فورية وتذكيرات</h3>
+                  <p>لا تفوّت أي جرعة! تصلك إشعارات فورية في الوقت المحدد لتبقى صحتك أولاً دائمًا.</p></div>
+              </article>
+              <article>
+               
+                <div class="content">
+                  <h3> إدارة الأدوية والمخزون</h3>
+                  <p>صفحة مخصصة لعرض جميع الأدوية المتوفرة في المستودع، مع تفاصيل كل دواء وتاريخ إنتاجه وصلاحيته وإمكانية إضافته إلى علاجك.</p>
+                </div>
+              </article>
+              <article>
+             
+                <div class="content">
+                  <h3>ملف صحي شخصي</h3>
+                  <p>احفظ معلوماتك الطبية وسجلّاتك بسهولة، ليقوم النظام بتخصيص توصيات وتنبيهات تتناسب مع حالتك الصحية.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+          <p>
+            &copy; <span id="current-year"></span>MyMeds. All rights reserved.
+          </p>
+        </div>
+      </footer>
+  
+      <button class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+  
+      <div id="cart-modal" class="modal">
+        <div class="modal-content">
+          <button class="close-modal-btn" aria-label="Close cart popup">
+            &times;
+          </button>
+          <h2>Shopping Cart</h2>
+          <div id="cart-items-container">
+            <p class="cart-empty-msg" style="display: none">
+              Your cart is empty.
+            </p>
+          </div>
+          <footer class="footer">
+            <div class="container">
+              <p>
+                &copy; <span id="current-year"></span>MyMeds. All rights reserved.
+              </p>
+            </div>
+          </footer>
+      
+          <button class="scroll-top-btn" aria-label="Scroll to top">
+            <i class="fas fa-arrow-up"></i>
+          </button>
+      
+          <div id="cart-modal" class="modal">
+            <div class="modal-content">
+              <button class="close-modal-btn" aria-label="Close cart popup">
+                &times;
+              </button>
+              <h2>Shopping Cart</h2>
+              <div id="cart-items-container">
+                <p class="cart-empty-msg" style="display: none">
+                  Your cart is empty.
+                </p>
+              </div>
+              <div class="cart-summary">
+                <strong>Subtotal:</strong> <span id="cart-subtotal">$0.00</span>
+              </div>
+              <div class="cart-actions">
+                <button class="btn btn-primary checkout-btn">
+                  Proceed to Checkout
+                </button>
+              </div>
+            </div>
+          </div><!--
+          <div id="product-detail-modal" class="modal">
+              <div class="modal-content product-detail-content">
+                  <button class="close-modal-btn" aria-label="Close product details">&times;</button>
+                  <div id="product-detail-container">
+                      </div>
+              </div>
+          </div>-->
+      
+          <script src="products.js"></script>
+          <script src="script.js"></script>
+        </body>
+      </html>
+      
+
+  
